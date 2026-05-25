@@ -412,7 +412,6 @@ export default function Home() {
               className="m-logo-wrap relative w-[320px] sm:w-[420px] lg:w-[560px] mb-2"
               style={{ transform: "translateX(-96px)" }}
             >
-              <div className="m-logo-arc absolute -top-7 left-[52%] h-24 w-[74%] -translate-x-1/2 rounded-t-full border-t border-yellow-500/35 opacity-90 shadow-[0_-10px_40px_rgba(246,185,0,0.20)]" />
 
               <img
                 src="/esse-logo.png"
