@@ -1320,7 +1320,6 @@ export default function AdminPage() {
 
       <div className="admin-wrap">
         <div className="notice">
-          <b>Not:</b> Bu panel araçları <b>cars</b> tablosuna kaydeder. Supabase Table Editor'da kontrol ederken <b>products</b> değil <b>cars</b> tablosuna bakmalısın.
         </div>
 
         <div className="admin-grid">

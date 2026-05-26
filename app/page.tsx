@@ -897,6 +897,42 @@ export default function Home() {
             color: #f6b900;
           }
 
+          .map-link {
+            display: inline-flex;
+            flex-direction: column;
+            gap: 10px;
+            position: relative;
+            padding: 4px 0;
+            transition: color .25s ease, transform .25s ease;
+          }
+
+          .map-link:hover {
+            color: #f6b900;
+            transform: translateX(4px);
+          }
+
+          .map-link::after {
+            content: "";
+            width: 0;
+            height: 2px;
+            border-radius: 999px;
+            background: linear-gradient(90deg, #f6b900, rgba(246,185,0,.12));
+            box-shadow: 0 0 16px rgba(246,185,0,.45);
+            transition: width .25s ease;
+          }
+
+          .map-link:hover::after {
+            width: 100%;
+          }
+
+          .map-open-text {
+            color: #f6b900;
+            font-size: 14px;
+            font-weight: 950;
+            letter-spacing: .18em;
+            text-transform: uppercase;
+          }
+
           .footer-bottom {
             margin-top: 58px;
             border-top: 1px solid rgba(246,185,0,.18);
@@ -982,6 +1018,7 @@ export default function Home() {
             .contact-button { min-height: 82px; }
             .button-text strong { font-size: 20px; }
             .info-card { align-items: flex-start; }
+            .map-open-text { font-size: 12px; letter-spacing: .14em; }
           }
         `}</style>
 
@@ -1063,11 +1100,20 @@ export default function Home() {
               <div className="info-icon">📍</div>
               <div>
                 <div className="info-label">Adres</div>
-                <div className="info-value">
-                  Gez Köy Mahallesi E80 Bulvarı
-                  <br />
-                  Erzurum Otonomi No 167
-                </div>
+                <a
+                  className="info-value map-link"
+                  href="https://www.google.com/maps/place/Esse+Motors/@39.9245554,41.1799037,17z/data=!3m1!4b1!4m6!3m5!1s0x406e59181a089a79:0x91a8c730eee45a2!8m2!3d39.9245554!4d41.1799037!16s%2Fg%2F11z7w1cxh2?hl=tr&entry=ttu&g_ep=EgoyMDI2MDUyMC4wIKXMDSoASAFQAw%3D%3D"
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="Esse Motors Google Maps konumunu aç"
+                >
+                  <span>
+                    Gez Köy Mahallesi E80 Bulvarı
+                    <br />
+                    Erzurum Otonomi No 167
+                  </span>
+                  <span className="map-open-text">Haritada Aç →</span>
+                </a>
               </div>
             </div>
           </div>
